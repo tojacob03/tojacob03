@@ -1,6 +1,6 @@
-### Hi, I'm Till/Rukawa.
+### Hi, I'm Till Oscar Jacob, known as Rukawa.
 
-I'm a data analyst who builds the tools I analyze with. Since 2019 I've worked
+I'm an esports analyst who builds the tools I analyze with. Since 2019 I've worked
 as an analyst and coach in competitive Clash Royale; in 2026 I prepared Morten
 and Viiper for every match of their CRL season, and they finished Top 4 and
 Top 8 at the World Finals.
@@ -47,5 +47,5 @@ build it AI-assisted (Lovable, Claude Code) and operate what I ship.
   <img src="/github-metrics.svg" alt="Till's GitHub metrics" />
 </p>
 
-Reach me at [to_jacob@me.com](mailto:to_jacob@me.com) or on
+Reach me at [till@rukawaanalytics.com](mailto:till@rukawaanalytics.com) or on
 [X](https://x.com/RukawaAnalyst).
